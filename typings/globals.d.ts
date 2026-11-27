@@ -1,6 +1,7 @@
 import { AsyncContextFrameBinding } from './internalBinding/async_context_frame';
 import { AsyncWrapBinding } from './internalBinding/async_wrap';
 import { BlobBinding } from './internalBinding/blob';
+import { BlockListBinding } from './internalBinding/block_list';
 import { BufferBinding } from './internalBinding/buffer';
 import { CJSLexerBinding } from './internalBinding/cjs_lexer';
 import { ConfigBinding } from './internalBinding/config';
@@ -55,6 +56,7 @@ interface InternalBindingMap {
   async_context_frame: AsyncContextFrameBinding;
   async_wrap: AsyncWrapBinding;
   blob: BlobBinding;
+  block_list: BlockListBinding;
   buffer: BufferBinding;
   cjs_lexer: CJSLexerBinding;
   config: ConfigBinding;
