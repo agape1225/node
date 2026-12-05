@@ -47,6 +47,7 @@ import { URLPatternBinding } from "./internalBinding/url_pattern";
 import { UtilBinding } from './internalBinding/util';
 import { UVBinding } from './internalBinding/uv';
 import { WASIBinding } from './internalBinding/wasi';
+import { WasmWebApiBinding } from './internalBinding/wasm_web_api';
 import { WatchdogBinding } from './internalBinding/watchdog';
 import { WorkerBinding } from './internalBinding/worker';
 import { ZlibBinding } from './internalBinding/zlib';
@@ -101,6 +102,7 @@ interface InternalBindingMap {
   util: UtilBinding;
   uv: UVBinding;
   wasi: WASIBinding;
+  wasm_web_api: WasmWebApiBinding;
   watchdog: WatchdogBinding;
   worker: WorkerBinding;
   zlib: ZlibBinding;
